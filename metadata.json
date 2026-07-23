@@ -1,0 +1,6 @@
+{
+  "name": "FocusDesk",
+  "description": "A calm, premium personal productivity system featuring Daily Top 3, Kanban board, customizable Pomodoro timer, personal notes, tomorrow planning, and Life Timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
